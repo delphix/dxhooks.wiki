@@ -12,9 +12,26 @@ The dxhooks scripts are provided as a tar file and can be decompressed using tar
 1. Download the dxhooks-<version>.tar.gz from Github
 2. Copy the dxhooks-<version>.tar.gz to target host
 3. Extract the tar file 
+#+BEGIN_QUOTE
 bq.    $ tar xvf dxhooks-1.1.0.tar 
+
+#+END_QUOTE
+#+BEGIN_QUOTE
 bq.    dxhooks/
+
+#+END_QUOTE
+#+BEGIN_QUOTE
 bq.    dxhooks/dxh_dbclone.sh
+
+#+END_QUOTE
+#+BEGIN_QUOTE
 bq.    dxhooks/dxh_oracle_hook.sh
+
+#+END_QUOTE
+#+BEGIN_QUOTE
 bq.    dxhooks/dxh_impdp.sh
+
+#+END_QUOTE
+#+BEGIN_QUOTE
 bq.    dxhooks/dxh_hook_profile.sh
+#+END_QUOTE
