@@ -32,7 +32,7 @@ The current release only support Oracle VDBs. The next version will support Syba
 
 The dxhooks directory contains the shell scripts for the framework and DBTEMPLATE directory is the foundation for cloning VDB templates.
 
-The DBTEMPLATE defines directory structure of the hook operations. Under hook operations directory, it contains 3 subdirectories: scripts, parfile, and sql. 
+The DBTEMPLATE defines directory structure of the hook operations. Under hook operations directory, it contains 3 sub-directories: scripts, parfile, and sql. 
 
 The [dxh_oracle_hook.sh](https://github.com/delphix/dxhooks/wiki/dxh_oracle_hook) is the main wrapper script that is called in the VDB hooks. 
 
