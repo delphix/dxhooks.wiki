@@ -18,7 +18,6 @@ Main wrapper script called in the hook operation
 alter user "DELPHIX" identified by values '5341A8CA7F896AC4';
 alter user "HR" identified by values '4C6D73C3E8B0F0DA';
 2018-03-03 00:43:20 [INFO]  executing pre-refresh dxh_wrapper_script.sh
-./dxh_oracle_hook.sh: line 113: [: =: unary operator expected
 2018-03-03 00:43:29 [INFO]  dxh_oracle_hook.sh execution completed.
 ```
 
