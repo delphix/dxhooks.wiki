@@ -22,7 +22,7 @@ The dxhooks scripts are provided as a tar file and can be decompressed using tar
 The current release only support Oracle VDBs. The next version will support Sybase VDBs. 
 
 ### Procedure
-1. Download the dxhooks-\<version\>.tar from Github
+1. Download the dxhooks-\<version\>.tar from Github [releases page](https://github.com/delphix/dxhooks/releases).
 2. Copy the dxhooks-\<version\>.tar to target host
 3. Extract the dxhooks-\<version\>.tar file 
 
