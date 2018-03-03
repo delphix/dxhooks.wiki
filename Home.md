@@ -4,6 +4,14 @@ dxhooks is a set of scripts, which are delivered by Delphix professional service
 
 It is written in shell and easily adaptable by DBAs. 
 
+## Why the needs for dxhooks?
+* No Global Repo in MC for Multi-Engine Deployments
+* With Operation Templates, if you have to make a change you can't easily push it out to all the VDBs currently using that hook...takes many clicks.
+* Automation--no current way to pull from an Operation Template without using the GUI.
+* We can "ship" hooks for typical requests:  expdb/impdb, /etc/hosts, listeners, password
+* Plumbing:  Logs/Debugging, how to run SQL
+* Large organization already used to managing their scripts on the OS, they don't want to hit a GUI.  Many already have a single admin server with NFS mounts to all the DB servers
+
 ## Installing dxhooks 
 
 The dxhooks scripts are provided as a tar file and can be decompressed using tar command. The script provides a template in setting setting up a pre and post script implementation for VDB operations. It can be run on Unix and Linux platform.
