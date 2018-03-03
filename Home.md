@@ -32,7 +32,7 @@ The dxhooks directory contains the shell scripts for the framework and DBTEMPLAT
 
 The DBTEMPLATE defines directory structure of the hook operations which is further subdivided into 3 directories: scripts, parfile, and sql.  
 
-The [dxh_oracke_hook.sh](https://github.com/delphix/dxhooks/wiki/dxh_oracle_hook) is the main wrapper script that is called in the VDB hooks. 
+The [dxh_oracle_hook.sh](https://github.com/delphix/dxhooks/wiki/dxh_oracle_hook) is the main wrapper script that is called in the VDB hooks. 
 
 The dxh_oracle_hook.sh is executed when it is configured in the hooks based on the hook operation type. It will first execute the **dxh_wrapper_script.sql** under sql directory then calls the **dxh_wrapper_script.sh** under scripts directory. 
 
