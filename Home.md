@@ -56,4 +56,4 @@ Below are the brief decription of the directories
 [[images/dxhooks_dirtree.png]]
 
 #dxhooks utilities
-List of dxtoolkit utilities can be found 
+List of dxtoolkit utilities can be found [here](https://github.com/delphix/dxhooks/wiki/dxhooks_utilities)
