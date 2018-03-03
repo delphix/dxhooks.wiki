@@ -4,7 +4,10 @@ dxhooks is a set of scripts, which are delivered by Delphix professional service
 
 It is written in shell and easily adaptable by DBAs. 
 
-## Why the needs for dxhooks?
+## Why the need for dxhooks?
+* Frequent requests of hook scripts
+* Speed up the VDB deliverables to end-users
+* No more multiple versions of hook scripts
 * No Global Repo in MC for Multi-Engine Deployments
 * With Operation Templates, if you have to make a change you can't easily push it out to all the VDBs currently using that hook...takes many clicks.
 * Automation--no current way to pull from an Operation Template without using the GUI.
