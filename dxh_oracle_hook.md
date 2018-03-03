@@ -24,4 +24,4 @@ Main wrapper script called in the hook operation
 |pre-stop           |Pre-Stop       |
 |post-stop          |Post-Stop      |
 
-
+Additional information can be found in [Customizing Oracle Management with Hook Operations]( https://docs.delphix.com/docs/delphix-administration/oracle-environments-and-data-sources/customizing-oracle-management-with-hook-operations) link
