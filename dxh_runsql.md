@@ -12,6 +12,7 @@ usage: ./dxh_runsql.sh -o config-clone|pre-refresh|post-refresh|pre-snapshot|pos
 Wrapper script to call Oracle expdp utility tool.
 
 **Example**
+
 _Connect using os authentication_
 > dxh_runsql.sh -o post-refresh -t dxh_create_user.sql
 
