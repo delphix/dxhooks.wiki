@@ -9,7 +9,9 @@
 # Description
 Script to clone DBTEMPLATE or VDB directory.
 
-**Example:**
+**Example**
 > dx_dbclone.sh -s DBTEMPLATE -t DEVDB
+
+**Output**
 > INFO: cloning directory DBTEMPLATE to DEVDB
 
