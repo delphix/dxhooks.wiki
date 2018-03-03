@@ -4,7 +4,7 @@
 # Description
 Main wrapper script called in the hook operation
 
-**Example:**
+**Example**
 > dx_oracle_hook.sh -o post-refresh
 
 # Arguments
