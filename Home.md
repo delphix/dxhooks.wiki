@@ -10,8 +10,8 @@ The dxhooks scripts are provided as a tar file and can be decompressed using tar
 
 ### Procedure
 1. Download the dxhooks-\<version\>.tar from Github
-2. Copy the dxhooks-<version>.tar to target host
-3. Extract the dxhooks-<version>.tar file 
+2. Copy the dxhooks-\<version\>.tar to target host
+3. Extract the dxhooks-\<version\>.tar file 
 
    [[images/tar_directory.png]]
 
