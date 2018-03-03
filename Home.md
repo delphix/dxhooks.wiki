@@ -48,7 +48,7 @@ Below are the brief decription of the directories
 | DBTEMPLATE            |VDB template directory      |
 | hook operations       |Hook operations directory (e.g. config-clone,pre-refresh...) |
 | sql                   |Contains the sql script for each hook operation type. dxh_wrapper_script.sql is called on dxh_oracle_hook.sh      |
-| scripts               |Contains the scripts for each hook operation type. dxh_wrapper_script.sh is called on dxh_oracle_hook.sh      |
+| scripts               |Contains the shell scripts for each hook operation type. dxh_wrapper_script.sh is called on dxh_oracle_hook.sh      |
 | parfile               |Contains the expdp/impdp parameter file|
 | logs                  |Contains the scripts log|
 
