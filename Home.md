@@ -32,14 +32,15 @@ Additional information on hooks operations can be found in this link [Customizin
 
 Below are the brief decription of the directories
 
-|**Directory**      | **Description**        |
-|-------------------|:--------------------------|
-| dxhooks           |base directory             | 
-| DBTEMPLATE        |VDB template directory     |
-| _operation_type_  |hook operation type directory|
-| _operation_type_  |hook operation type directory|
-
-
+|**Directory**      | **Description**         |
+|-------------------|:--------------------------- |
+| dxhooks           |Base directory              | 
+| DBTEMPLATE        |VDB template directory      |
+| _operation_type_  |Hook operation type directory |
+| sql               |Contains the sql script for each hook operation type. dxh_wrapper_script.sql is called on dxh_oracle_hook.sh |
+| scripts          |Contains the scripts for each hook operation type. dxh_wrapper_script.sh is called on dxh_oracle_hook.sh |
+| parfile          |Contains the expdp/impdp parameter file|
+| logs         |Contains the scripts log|
 
 [[images/dxhooks_dirtree.png]]
 
