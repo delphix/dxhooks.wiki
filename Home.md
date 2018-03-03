@@ -55,4 +55,5 @@ Below are the brief decription of the directories
 
 [[images/dxhooks_dirtree.png]]
 
-#dxhooks commands
+#dxhooks utilities
+List of dxtoolkit utilities can be found 
