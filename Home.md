@@ -32,11 +32,8 @@ The dxhooks directory contains the shell scripts for the framework and DBTEMPLAT
 
 The DBTEMPLATE defines directory structure of the hook operations which is further subdivided into 3 directories: scripts, parfile, and sql.  
 
-The dxh_oracle_hook.sh is the main wrapper script that is called in the VDB hooks. Please refer to syntax below:
+The [dxh_oracke_hook.sh](https://github.com/delphix/dxhooks/wiki/dxh_oracle_hook) is the main wrapper script that is called in the VDB hooks. 
 
-```Usage: dxh_oracle_hook.sh -o config-clone|pre-refresh|post-refresh|pre-snapshot|post-snapshot|pre-rewind|post-rewind|pre-start|post-stop`
-`   where: -o operation_type [config-clone|pre-refresh|post-refresh|pre-snapshot|post-snapshot|pre-rewind|post-rewind|pre-start|post-stop] 
-```
 The dxh_oracle_hook.sh is executed when it is configured in the hooks based on the hook operation type. It will first execute the **dxh_wrapper_script.sql** under sql directory then calls the **dxh_wrapper_script.sh** under scripts directory. 
 
 Additional information on hooks operations can be found in this link [Customizing Oracle Management with Hook Operations](https://docs.delphix.com/docs/delphix-administration/oracle-environments-and-data-sources/customizing-oracle-management-with-hook-operations) 
