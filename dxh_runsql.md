@@ -14,6 +14,13 @@ Wrapper script to call Oracle expdp utility tool.
 **Example**
 > dxh_runsql.sh -o post-refresh -t dxh_create_user.sql
 
+**Sample sql script file - dxh_create_user.sql**
+```
+PROMPT *** create testuser account ***
+create user testuser identified by testtuser default tablespace users;
+grant resource to testuser;
+```
+
 **Output**
 ```
 2018-03-03 01:03:32 [INFO]  dxh_runsql.sh execution started
