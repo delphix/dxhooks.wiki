@@ -1,5 +1,5 @@
 # Synopsis
-dxh_expdp.sh -o <hook_operation> -d <dump directory>  -p <parfile>
+dxh_expdp.sh -o \<hook_operation\> -d \<dump directory\>  -p \<parfile\>
 
 # Arguments
 * **-o** config-clone|pre-refresh|post-refresh|pre-snapshot|post-snapshot|pre-rewind|post-rewind|pre-start|post-stop
