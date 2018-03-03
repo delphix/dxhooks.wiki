@@ -19,9 +19,9 @@ Main wrapper script called in the hook operation
 |post-rewind        |Post-Rewind    |
 |pre-snapshot       |Pre-Snapshot   |
 |post-snapshot      |Post-Snapshot  |
-|pre-start          |pre-start      |
-|post-start         |post-start     |
-|pre-stop           |pre-stop       |
-|post-stop          |post-stop      |
+|pre-start          |Pre-Start      |
+|post-start         |Post-Start     |
+|pre-stop           |Pre-Stop       |
+|post-stop          |Post-Stop      |
 
 
