@@ -38,7 +38,7 @@ The [dxh_oracle_hook.sh](https://github.com/delphix/dxhooks/wiki/dxh_oracle_hook
 
 The script is executed when it is configured in the hooks based on the hook operation type. It will first execute the **dxh_wrapper_script.sql** under sql directory then calls the **dxh_wrapper_script.sh** under scripts directory. 
 
-Additional information on hooks operations can be found in this link [Customizing Oracle Management with Hook Operations](https://docs.delphix.com/docs/delphix-administration/oracle-environments-and-data-sources/customizing-oracle-management-with-hook-operations) 
+Additional information on VDB hook operations can be found in this link [Customizing Oracle Management with Hook Operations](https://docs.delphix.com/docs/delphix-administration/oracle-environments-and-data-sources/customizing-oracle-management-with-hook-operations) 
 
 Below are the brief decription of the directories
 
