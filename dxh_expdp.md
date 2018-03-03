@@ -2,7 +2,7 @@
 dxh_expdp.sh -o \<hook_operation\> -d \<dump directory\>  -p \<parfile\>
 
 # Arguments
-* **-o** hook operation (config-clone|pre-refresh|post-refresh|pre-snapshot|post-snapshot|pre-rewind|post-rewind|pre-start|post-stop)
+* **-o** hook operation type (config-clone|pre-refresh|post-refresh|pre-snapshot|post-snapshot|pre-rewind|post-rewind|pre-start|post-stop)
 * **-d** Dump directory
 * **-p** expdp parameter file. 
          Parameter file should be in dxhooks/<DBNAME>/<hook-operation>/parfile directory
