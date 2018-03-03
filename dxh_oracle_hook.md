@@ -9,18 +9,19 @@ Main wrapper script called in the hook operation
 
 #Arguments
 * **-o** Specify the hook operation type 
-|Hook Operation Type|Hook      |
-|-------------------|:---------|
+
+|Hook Operation Type|Hook           |
+|-------------------|---------------|
 |config-clone       |Configure Clone|
-|pre-refresh        |Pre-Refresh|
-|post-refresh       |Post-Refresh|
-|pre-rewind         |Pre-Rewind|
-|post-rewind        |Post-Rewind|
-|pre-snapshot         |Pre-Snapshot|
-|post-snapshot        |Post-Snapshot|
-|pre-start           |pre-start|
-|post-start          |post-start|
-|pre-stop           |pre-stop|
-|post-stop          |post-stop|
+|pre-refresh        |Pre-Refresh    |
+|post-refresh       |Post-Refresh   |
+|pre-rewind         |Pre-Rewind     |
+|post-rewind        |Post-Rewind    |
+|pre-snapshot       |Pre-Snapshot   |
+|post-snapshot      |Post-Snapshot  |
+|pre-start          |pre-start      |
+|post-start         |post-start     |
+|pre-stop           |pre-stop       |
+|post-stop          |post-stop      |
 
 
