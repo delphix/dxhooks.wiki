@@ -13,6 +13,15 @@ Wrapper script to call Oracle impdp utility tool.
 **Example**
 > ./dxh_impdp.sh -o post-refresh -d /softwares/scripts/dxhooks/dumpdir -p DEVDB.expdp.delphix.par
 
+**Parfile Example _DEVDB.expdp.delphix.par_**
+```
+schemas=DELPHIX
+dumpfile=DEVDB.DELPHIX.dmp
+logfile=DEVDB.DELPHIX.log
+content=ALL
+table_exists_action=REPLACE
+```
+
 **Output**
 ```
 2018-03-02 23:57:03 [INFO]  dxh_impdp.sh execution started
