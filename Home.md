@@ -26,7 +26,33 @@ The current release only support Oracle. The future version will extend support 
 2. Copy the dxhooks-\<version\>.tar to target host
 3. Extract the dxhooks-\<version\>.tar file 
 
-   [[images/tar_directory.png]]
+```
+[delphix@vlab02 x]$ tar xvf dxhooks-1.1.0.tar 
+dxhooks/
+dxhooks/x.sh
+dxhooks/dxh_dbclone.sh
+dxhooks/dxh_oracle_hook.sh
+dxhooks/dxh_impdp.sh
+dxhooks/dxh_hook_profile.sh
+dxhooks/DBTEMPLATE/
+dxhooks/DBTEMPLATE/post-start/
+dxhooks/DBTEMPLATE/post-start/scripts/
+dxhooks/DBTEMPLATE/post-start/scripts/dxh_wrapper_script.sh
+dxhooks/DBTEMPLATE/post-start/sql/
+dxhooks/DBTEMPLATE/post-start/sql/dxh_reset_user_password.sql
+dxhooks/DBTEMPLATE/post-start/sql/dxh_custom_create_user.sql
+dxhooks/DBTEMPLATE/post-start/sql/dxh_wrapper_script.sql
+dxhooks/DBTEMPLATE/post-start/parfile/
+dxhooks/DBTEMPLATE/post-start/parfile/DBTEMPLATE.expdp.delphix.par
+dxhooks/DBTEMPLATE/post-start/parfile/DBTEMPLATE.impdp.delphix.par
+......
+......
+dxhooks/DBTEMPLATE/post-stop/parfile/DBTEMPLATE.expdp.delphix.par
+dxhooks/DBTEMPLATE/post-stop/parfile/DBTEMPLATE.impdp.delphix.par
+dxhooks/dxh_hook_functions.sh
+dxhooks/dxh_expdp.sh
+dxhooks/dxh_runsql.sh
+```
 
 ### dxhooks Directory Tree
 
