@@ -7,8 +7,7 @@ Main wrapper script called in the hook operation
 ## Example:
 > dx_oracle_hook.sh -o post-refresh
 
-
-#Arguments
+Arguments
 * **-o** Specify the hook operation type 
 
 |Hook Operation Type|Hook           |
