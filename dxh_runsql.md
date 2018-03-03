@@ -1,5 +1,5 @@
 # Synopsis
-usage: ./dxh_runsql.sh -o config-clone|pre-refresh|post-refresh|pre-snapshot|post-snapshot|pre-rewind|post-rewind|pre-start|post-stop [-s {SERVICE_NAME|ORACLE_SID}] -u {USERNAME} -p {PASSWORD} -t {SQL_SCRIPT}
+dxh_runsql.sh -o config-clone|pre-refresh|post-refresh|pre-snapshot|post-snapshot|pre-rewind|post-rewind|pre-start|post-stop [-s {SERVICE_NAME|ORACLE_SID}] -u {USERNAME} -p {PASSWORD} -t {SQL_SCRIPT}
 
 # Arguments
 * **-o** hook operation type (config-clone|pre-refresh|post-refresh|pre-snapshot|post-snapshot|pre-rewind|post-rewind|pre-start|post-stop)
