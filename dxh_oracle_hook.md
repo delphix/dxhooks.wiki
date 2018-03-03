@@ -7,7 +7,7 @@ Main wrapper script called in the hook operation
 **Example**
 > dx_oracle_hook.sh -o post-refresh
 
-**Sample Output**
+**Output**
 ```
 2018-03-03 00:43:20 [INFO]  dxh_oracle_hook.sh execution started
 2018-03-03 00:43:20 [DEBUG] entering :::check_dir_exists():::
