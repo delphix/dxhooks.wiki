@@ -13,5 +13,7 @@ Script to clone DBTEMPLATE or VDB directory.
 > dx_dbclone.sh -s DBTEMPLATE -t DEVDB
 
 **Output**
-> INFO: cloning directory DBTEMPLATE to DEVDB
+```
+INFO: cloning directory DBTEMPLATE to DEVDB
+```
 
