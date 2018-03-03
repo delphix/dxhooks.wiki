@@ -29,6 +29,9 @@ grant resource to testuser;
 2018-03-03 01:03:32 [DEBUG] entering :::exec_sqlplus_script:::
 2018-03-03 01:03:32 [DEBUG] executing ./DEVDB/post-refresh/sql/dxh_create_user.sql
 2018-03-03 01:03:32 [DEBUG] *** create testuser account ***
+User created.
+Grant succeeded.
+2018-03-03 01:03:32 [INFO]  dxh_runsql.sh execution completed
 ```
 **Example**
 > dxh_runsql.sh -o post-refresh -t dxh_create_user.sql
