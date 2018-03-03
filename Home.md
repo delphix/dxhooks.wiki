@@ -19,7 +19,7 @@ It is written in shell and easily adaptable by DBAs.
 
 The dxhooks scripts are provided as a tar file and can be decompressed using tar command. The script provides a template in setting setting up a pre and post script implementation for VDB operations. It can be run on Unix and Linux platform.
 
-The current will release will only work for Oracle VDBs. The next version will support Sybase VDBs. 
+The current release only support Oracle VDBs. The next version will support Sybase VDBs. 
 
 ### Procedure
 1. Download the dxhooks-\<version\>.tar from Github
