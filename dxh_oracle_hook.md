@@ -4,10 +4,11 @@
 # Description
 Main wrapper script called in the hook operation
 
-## Example:
+**Example:**
 > dx_oracle_hook.sh -o post-refresh
 
-Arguments
+
+#as
 * **-o** Specify the hook operation type 
 
 |Hook Operation Type|Hook           |
