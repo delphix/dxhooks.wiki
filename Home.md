@@ -47,8 +47,6 @@ dxhooks/DBTEMPLATE/post-start/parfile/DBTEMPLATE.expdp.delphix.par
 dxhooks/DBTEMPLATE/post-start/parfile/DBTEMPLATE.impdp.delphix.par
 ......
 ......
-dxhooks/DBTEMPLATE/post-stop/parfile/DBTEMPLATE.expdp.delphix.par
-dxhooks/DBTEMPLATE/post-stop/parfile/DBTEMPLATE.impdp.delphix.par
 dxhooks/dxh_hook_functions.sh
 dxhooks/dxh_expdp.sh
 dxhooks/dxh_runsql.sh
