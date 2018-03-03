@@ -27,9 +27,8 @@ The current release only support Oracle. The future version will extend support 
 3. Extract the dxhooks-\<version\>.tar file 
 
 ```
-[delphix@vlab02 x]$ tar xvf dxhooks-1.1.0.tar 
+$ tar xvf dxhooks-1.1.0.tar 
 dxhooks/
-dxhooks/x.sh
 dxhooks/dxh_dbclone.sh
 dxhooks/dxh_oracle_hook.sh
 dxhooks/dxh_impdp.sh
