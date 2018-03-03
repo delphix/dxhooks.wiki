@@ -13,7 +13,7 @@ Wrapper script to call Oracle impdp utility tool.
 **Example**
 > ./dxh_impdp.sh -o post-refresh -d /softwares/scripts/dxhooks/dumpdir -p DEVDB.expdp.delphix.par
 
-**Parfile example - DEVDB.expdp.delphix.par**
+**Parfile example - DEVDB.impdp.delphix.par**
 ```
 schemas=DELPHIX
 dumpfile=DEVDB.DELPHIX.dmp
