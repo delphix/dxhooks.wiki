@@ -18,6 +18,14 @@ Wrapper script to call Oracle expdp utility tool.
 **Example**
 > ./dxh_expdp.sh -o pre-refresh -d /softwares/scripts/dxhooks/dumpdir -p DEVDB.expdp.delphix.par
 
+**Parfile example - DEVDB.expdp.delphix.par**
+```
+schemas=DELPHIX
+dumpfile=DEVDB.DELPHIX.dmp
+logfile=DEVDB.DELPHIX.log
+reuse_dumpfiles=Y
+```
+
 **Output**
 ```
 2018-03-02 23:47:11 [INFO]  dxh_expdp.sh execution started
